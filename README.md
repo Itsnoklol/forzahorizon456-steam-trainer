@@ -1,28 +1,42 @@
-Forza Horizon Universal Trainer
+# Forza Horizon Universal Trainer
 
-Supported Games
+## Supported games
+- [ ] Forza Horizon 4
+- [ ] Forza Horizon 5
+- [ ] Forza Horizon 6
 
-* Forza Horizon 4
-* Forza Horizon 5
-* Forza Horizon 6
+## Features
 
-Features
+### Credits & rewards
+- [ ] Give Credits
+- [ ] Give Wheelspins
+- [ ] Give Super Wheelspins
+- [ ] Wheelspin Money Multiplier
 
-Credits & Rewards
+### Vehicle
+- [ ] Car Acceleration Multiplier
+- [ ] Velocity Multiplier
+- [ ] Super Brake
+- [ ] Gravity Multiplier
 
-* [ ]	Give Credits
-* [ ]	Give Wheelspins
-* [ ]	Give Super Wheelspins
-* [ ]	Wheelspin Money Multiplier
+### World & racing
+- [ ] Teleport to Waypoint on Map
+- [ ] Freeze AI Opponents During Races
 
-Vehicle Modifications
+## Application progress
+- [x] C++ desktop GUI
+- [x] Game selector
+- [x] Feature list
+- [ ] Game detection
+- [ ] Game feature implementation
 
-* [ ]	Car Acceleration Multiplier
-* [ ]	Velocity Multiplier
-* [ ]	Super Brake
-* [ ]	Gravity Multiplier
+The current version is a GUI foundation. The listed trainer features are not implemented yet.
 
-World & Racing
+## Build
 
-* [ ]	Teleport to Waypoint on Map
-* [ ]	Freeze AI Opponents During Races
+Requirements: Windows 10/11, Visual Studio 2022 with Desktop development with C++, and CMake 3.20+.
+
+```powershell
+cmake -S . -B build
+cmake --build build --config Release
+```
